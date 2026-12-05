@@ -1,0 +1,185 @@
+{
+  "generatedAt": "2026-12-05T03:30:43.452Z",
+  "runsSimulated": 1000,
+  "winRate": 0.424,
+  "avgFloorReached": 7.38,
+  "avgCombatTurns": 6.29,
+  "infiniteLoopsDetected": 0,
+  "maxCardsSingleTurn": 8,
+  "nerfedCards": [
+    {
+      "cardId": "prefetch_cache",
+      "cardName": "Prefetch Cache",
+      "change": "Added Exhaust (0 cost, Draw 2, Exhaust)",
+      "reason": "Pass 1 infinite loop enabler: 43 turns >=18 cards (1,282 plays), tripped 30-card engine guard."
+    },
+    {
+      "cardId": "turbo_bus",
+      "cardName": "Turbo Bus",
+      "change": "Removed Draw 1 and added Exhaust (0 cost, +2 Energy, Exhaust)",
+      "reason": "Pass 1 infinite loop co-enabler: 34 turns >=18 cards (1,016 plays), 92.5% WR across 214 runs."
+    },
+    {
+      "cardId": "dangling_ref",
+      "cardName": "Dangling Ref",
+      "change": "Memory Leak 5 -> 3 (kept 1 Weak)",
+      "reason": "99.2% WR in Pass 1 and +22.8pp WR delta outlier in Pass 2 (60.8% vs 38.0% baseline)."
+    },
+    {
+      "cardId": "dampen_signal",
+      "cardName": "Dampen Signal",
+      "change": "Damage 6 -> 4, Weak 2 -> 1 (kept 4 Block)",
+      "reason": "Pass 2 +26.4pp WR delta outlier (64.4% WR vs 38.0% baseline across 104 runs)."
+    },
+    {
+      "cardId": "reactive_plating",
+      "cardName": "Reactive Plating",
+      "change": "Block 7 (+2/Firewall) -> 6 (+1/Firewall) (kept Retain, 2 Thorns)",
+      "reason": "Pass 2 +20.4pp WR delta outlier (58.4% WR vs 38.0% baseline across 113 runs)."
+    },
+    {
+      "cardId": "garbage_collector",
+      "cardName": "Garbage Collector",
+      "change": "Damage 8 -> 6, Leak scaling +3 -> +2, Heal 4 -> 3, added Exhaust",
+      "reason": "Pass 1 97.3% WR (146 runs); unbounded repeatable healing and high burst."
+    },
+    {
+      "cardId": "zero_day_worm",
+      "cardName": "Zero-Day Worm",
+      "change": "AoE Memory Leak 6 -> 4, Vulnerable 2 -> 1, added Exhaust",
+      "reason": "Pass 1 98.2% WR (165 runs); repeatable AoE DoT and Vulnerable amplification."
+    },
+    {
+      "cardId": "meltdown_beam",
+      "cardName": "Meltdown Beam",
+      "change": "Damage 14 -> 12, Overclock scaling +3 -> +2, self-damage 3 -> 2",
+      "reason": "Pass 1 99.1% WR (114 runs); double-dipped with base Overclock (+5 dmg/stack)."
+    },
+    {
+      "cardId": "arc_flurry",
+      "cardName": "Arc Flurry",
+      "change": "Damage 5x3 -> 4x3",
+      "reason": "Pass 1 97.3% WR (113 runs); excessive triple-hit scaling with Overclock."
+    },
+    {
+      "cardId": "exploit_vector",
+      "cardName": "Exploit Vector",
+      "change": "Damage 9 -> 7, Vulnerable 2 -> 1 (kept Draw 1)",
+      "reason": "Pass 1 97.5% WR (158 runs); overtuned 1-cost cantrip with 2 Vulnerable."
+    },
+    {
+      "cardId": "voltage_spike",
+      "cardName": "Voltage Spike",
+      "change": "Damage 7 -> 6 (kept +1 Overclock)",
+      "reason": "Pass 1 100.0% WR (67 runs); trimmed early burst damage on Overclock ramp."
+    }
+  ],
+  "topCards": [
+    {
+      "cardId": "redline_protocol",
+      "name": "Redline Protocol",
+      "winRateWithCard": 0.6309,
+      "pickCount": 149,
+      "avgPlaysPerRun": 2.19
+    },
+    {
+      "cardId": "spike_mesh",
+      "name": "Spike Mesh",
+      "winRateWithCard": 0.629,
+      "pickCount": 62,
+      "avgPlaysPerRun": 9.55
+    },
+    {
+      "cardId": "dangling_ref",
+      "name": "Dangling Ref",
+      "winRateWithCard": 0.6071,
+      "pickCount": 112,
+      "avgPlaysPerRun": 7.54
+    },
+    {
+      "cardId": "shield_slam",
+      "name": "Shield Slam",
+      "winRateWithCard": 0.597,
+      "pickCount": 67,
+      "avgPlaysPerRun": 6.4
+    },
+    {
+      "cardId": "exploit_vector",
+      "name": "Exploit Vector",
+      "winRateWithCard": 0.5817,
+      "pickCount": 153,
+      "avgPlaysPerRun": 7.24
+    },
+    {
+      "cardId": "reactive_plating",
+      "name": "Reactive Plating",
+      "winRateWithCard": 0.5741,
+      "pickCount": 108,
+      "avgPlaysPerRun": 8.19
+    },
+    {
+      "cardId": "null_pointer",
+      "name": "Null Pointer",
+      "winRateWithCard": 0.5652,
+      "pickCount": 92,
+      "avgPlaysPerRun": 7.74
+    },
+    {
+      "cardId": "heap_spray",
+      "name": "Heap Spray",
+      "winRateWithCard": 0.5603,
+      "pickCount": 116,
+      "avgPlaysPerRun": 8.3
+    },
+    {
+      "cardId": "citadel_core",
+      "name": "Citadel Core",
+      "winRateWithCard": 0.5484,
+      "pickCount": 155,
+      "avgPlaysPerRun": 2.49
+    },
+    {
+      "cardId": "corrupt_sector",
+      "name": "Corrupt Sector",
+      "winRateWithCard": 0.5,
+      "pickCount": 124,
+      "avgPlaysPerRun": 6.9
+    },
+    {
+      "cardId": "garbage_collector",
+      "name": "Garbage Collector",
+      "winRateWithCard": 0.4688,
+      "pickCount": 96,
+      "avgPlaysPerRun": 2.11
+    },
+    {
+      "cardId": "dampen_signal",
+      "name": "Dampen Signal",
+      "winRateWithCard": 0.4615,
+      "pickCount": 65,
+      "avgPlaysPerRun": 7.18
+    }
+  ],
+  "archetypeStats": [
+    {
+      "name": "Overclock Aggro",
+      "runs": 250,
+      "winRate": 0.416
+    },
+    {
+      "name": "Memory Leak DoT",
+      "runs": 250,
+      "winRate": 0.456
+    },
+    {
+      "name": "Firewall Fortress",
+      "runs": 250,
+      "winRate": 0.436
+    },
+    {
+      "name": "Combo Hunter",
+      "runs": 250,
+      "winRate": 0.388
+    }
+  ]
+}
